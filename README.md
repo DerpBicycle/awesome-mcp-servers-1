@@ -154,6 +154,7 @@ Official integrations are maintained by companies building production ready MCP 
 - **[Fireproof](https://github.com/fireproof-storage/mcp-database-server)** - Immutable ledger database with live synchronization
 - **[FlyonUI](https://github.com/themeselection/flyonui-mcp)** - Build modern, production-ready UI blocks, components, and landing pages in minutes.
 - **[Fulcra Context](https://github.com/fulcradynamics/fulcra-context-mcp)** - Fulcra Context MCP server for accessing your personal health, workouts, sleep, location, and more, all privately. Built around [Context by Fulcra](https://www.fulcradynamics.com/).
+- **[Game Industry Library](https://gameindustrylibrary.com/help/mcp-server)** - Search 300+ game industry research reports from analysts like Newzoo, Sensor Tower, AppMagic, and IDC. Hybrid full-text + semantic search, fact-checked claims, structured chart data, and citation generation. OAuth 2.1 + DCR remote MCP at `https://gameindustrylibrary.com/api/mcp`, or stdio bridge via `npx github:DerpBicycle/gil-mcp-bridge`.
 - **[Gcore Cloud](https://github.com/G-Core/gcore-mcp-server)** - Gcore's Cloud Official MCP Server
 - **[GitHub](https://github.com/github/github-mcp-server)** - GitHub's official MCP Server
 - **[Gitee](https://github.com/oschina/mcp-gitee)** - Gitee API integration, repository, issue, and pull request management, and more.
